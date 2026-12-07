@@ -25,7 +25,6 @@ export class NavBarComponent implements OnInit{
     let usuario:Usuario;
     this.usuarioService.buscarUsuario(localStorage.getItem("email")||"").subscribe({
       next:(response)=>{
-        console.log(response);
         usuario = new Usuario(response.usuario.nombre, response.usuario.apellido, 
                               response.usuario.email, response.usuario.contrasenia, 
                               response.usuario.enabled);
