@@ -14,11 +14,10 @@ import { GlobalComponent } from '../global/global.component';
  * LecturasComponent
  */
 @Component({
-  selector: 'app-dashboard',
-  standalone: true,
-  imports: [SidenavComponent, NavBarComponent, PlantasComponent, LecturasComponent, GlobalComponent],
-  templateUrl: './dashboard.component.html',
-  styleUrl: './dashboard.component.scss'
+    selector: 'app-dashboard',
+    imports: [SidenavComponent, NavBarComponent, PlantasComponent, LecturasComponent, GlobalComponent],
+    templateUrl: './dashboard.component.html',
+    styleUrl: './dashboard.component.scss'
 })
 export class DashboardComponent {
 

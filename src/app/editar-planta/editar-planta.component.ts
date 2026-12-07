@@ -12,11 +12,10 @@ import { DatosCompartidosService } from '../services/DatosCompartidosService.ser
  * Utiliza los servicios de PlantaService, PaisService y DatosService
  */
 @Component({
-  selector: 'app-editar-planta',
-  standalone: true,
-  imports: [ReactiveFormsModule],
-  templateUrl: './editar-planta.component.html',
-  styleUrl: './editar-planta.component.scss'
+    selector: 'app-editar-planta',
+    imports: [ReactiveFormsModule],
+    templateUrl: './editar-planta.component.html',
+    styleUrl: './editar-planta.component.scss'
 })
 export class EditarPlantaComponent implements OnInit{
   //Array destinado a acceder a la información del array que tiene el response;

@@ -9,11 +9,10 @@ import { DatosCompartidosService } from '../services/DatosCompartidosService.ser
  * Utiliza los servicios de LecturaService, SensorService y DatosService.
  */
 @Component({
-  selector: 'app-global',
-  standalone: true,
-  imports: [],
-  templateUrl: './global.component.html',
-  styleUrl: './global.component.scss'
+    selector: 'app-global',
+    imports: [],
+    templateUrl: './global.component.html',
+    styleUrl: './global.component.scss'
 })
 export class GlobalComponent implements OnInit{
   //Variable que mostrará la cantidad de lecturas Ok

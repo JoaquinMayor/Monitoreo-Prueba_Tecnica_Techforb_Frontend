@@ -15,11 +15,10 @@ import { DatosCompartidosService } from '../services/DatosCompartidosService.ser
  */
 
 @Component({
-  selector: 'app-crear-planta',
-  standalone: true,
-  imports: [ReactiveFormsModule],
-  templateUrl: './crear-planta.component.html',
-  styleUrl: './crear-planta.component.scss'
+    selector: 'app-crear-planta',
+    imports: [ReactiveFormsModule],
+    templateUrl: './crear-planta.component.html',
+    styleUrl: './crear-planta.component.scss'
 })
 export class CrearPlantaComponent implements OnInit{
   //Arreglo para acceder a la información del array de paises.

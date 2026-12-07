@@ -7,11 +7,10 @@ import { DatosCompartidosService } from '../services/DatosCompartidosService.ser
  * Utiliza los servicios de LecturaService y DatosService.
  */
 @Component({
-  selector: 'app-lecturas',
-  standalone: true,
-  imports: [],
-  templateUrl: './lecturas.component.html',
-  styleUrl: './lecturas.component.scss'
+    selector: 'app-lecturas',
+    imports: [],
+    templateUrl: './lecturas.component.html',
+    styleUrl: './lecturas.component.scss'
 })
 export class LecturasComponent implements OnInit{
 

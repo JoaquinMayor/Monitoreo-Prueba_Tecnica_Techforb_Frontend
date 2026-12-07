@@ -9,11 +9,10 @@ import { Usuario } from '../models/perfil/Usuario';
  */
 
 @Component({
-  selector: 'app-nav-bar',
-  standalone: true,
-  imports: [],
-  templateUrl: './nav-bar.component.html',
-  styleUrl: './nav-bar.component.scss'
+    selector: 'app-nav-bar',
+    imports: [],
+    templateUrl: './nav-bar.component.html',
+    styleUrl: './nav-bar.component.scss'
 })
 export class NavBarComponent implements OnInit{
   //Variable que almacena el nombre completo del usuario logueado
