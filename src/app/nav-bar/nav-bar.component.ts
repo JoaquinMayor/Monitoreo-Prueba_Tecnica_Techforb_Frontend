@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { UsuarioService } from '../services/UsuarioService.service';
 import { Usuario } from '../models/perfil/Usuario';
 
@@ -9,11 +9,11 @@ import { Usuario } from '../models/perfil/Usuario';
  */
 
 @Component({
-  selector: 'app-nav-bar',
-  standalone: true,
-  imports: [],
-  templateUrl: './nav-bar.component.html',
-  styleUrl: './nav-bar.component.scss'
+    selector: 'app-nav-bar',
+    imports: [],
+    templateUrl: './nav-bar.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './nav-bar.component.scss'
 })
 export class NavBarComponent implements OnInit{
   //Variable que almacena el nombre completo del usuario logueado
@@ -25,7 +25,6 @@ export class NavBarComponent implements OnInit{
     let usuario:Usuario;
     this.usuarioService.buscarUsuario(localStorage.getItem("email")||"").subscribe({
       next:(response)=>{
-        console.log(response);
         usuario = new Usuario(response.usuario.nombre, response.usuario.apellido, 
                               response.usuario.email, response.usuario.contrasenia, 
                               response.usuario.enabled);

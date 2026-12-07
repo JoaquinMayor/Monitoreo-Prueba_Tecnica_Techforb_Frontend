@@ -1,4 +1,4 @@
-import { Component, booleanAttribute } from '@angular/core';
+import { Component, booleanAttribute, ChangeDetectionStrategy } from '@angular/core';
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { UsuarioService } from '../services/UsuarioService.service';
 import { Router } from '@angular/router';
@@ -10,11 +10,11 @@ import { Usuario } from '../models/perfil/Usuario';
  * Utiliza el UsuarioService y el Router.
  */
 @Component({
-  selector: 'app-registro',
-  standalone: true,
-  imports: [ReactiveFormsModule],
-  templateUrl: './registro.component.html',
-  styleUrl: './registro.component.scss'
+    selector: 'app-registro',
+    imports: [ReactiveFormsModule],
+    templateUrl: './registro.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './registro.component.scss'
 })
 export class RegistroComponent {
   //Variable destinadoa  la funcionalidad de la imagen del ojo.

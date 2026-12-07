@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 
 import { Planta } from '../models/informacion/Planta';
 import { PlantaService } from '../services/PlantasService.service';
@@ -12,11 +12,11 @@ import { DatosCompartidosService } from '../services/DatosCompartidosService.ser
  */
 
 @Component({
-  selector: 'app-plantas',
-  standalone: true,
-  imports: [CrearPlantaComponent, EditarPlantaComponent],
-  templateUrl: './plantas.component.html',
-  styleUrl: './plantas.component.scss'
+    selector: 'app-plantas',
+    imports: [CrearPlantaComponent, EditarPlantaComponent],
+    templateUrl: './plantas.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './plantas.component.scss'
 })
 export class PlantasComponent implements OnInit {
   datos: any[] = [];

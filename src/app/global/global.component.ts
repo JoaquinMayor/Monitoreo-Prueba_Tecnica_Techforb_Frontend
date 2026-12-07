@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { LecturaService } from '../services/LecturaService.service';
 import { SensorService } from '../services/SensoresService.service';
 import { DatosCompartidosService } from '../services/DatosCompartidosService.service';
@@ -9,11 +9,11 @@ import { DatosCompartidosService } from '../services/DatosCompartidosService.ser
  * Utiliza los servicios de LecturaService, SensorService y DatosService.
  */
 @Component({
-  selector: 'app-global',
-  standalone: true,
-  imports: [],
-  templateUrl: './global.component.html',
-  styleUrl: './global.component.scss'
+    selector: 'app-global',
+    imports: [],
+    templateUrl: './global.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './global.component.scss'
 })
 export class GlobalComponent implements OnInit{
   //Variable que mostrará la cantidad de lecturas Ok

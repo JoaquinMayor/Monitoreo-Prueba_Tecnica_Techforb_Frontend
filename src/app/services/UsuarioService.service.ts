@@ -1,6 +1,6 @@
 import { Injectable, inject } from '@angular/core';
 import { Usuario } from '../models/perfil/Usuario';
-import { HttpClient, HttpClientModule, HttpHeaders } from '@angular/common/http';
+import { HttpClient, HttpHeaders } from '@angular/common/http';
 import { Observable } from 'rxjs';
 import { Rol } from '../models/perfil/Rol';
 import { API_URL } from './constantes';
