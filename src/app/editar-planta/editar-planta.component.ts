@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Input, OnInit, Output } from '@angular/core';
+import { Component, EventEmitter, Input, OnInit, Output, ChangeDetectionStrategy } from '@angular/core';
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { PlantaService } from '../services/PlantasService.service';
 import { PaisService } from '../services/PaisesService.service';
@@ -15,6 +15,7 @@ import { DatosCompartidosService } from '../services/DatosCompartidosService.ser
     selector: 'app-editar-planta',
     imports: [ReactiveFormsModule],
     templateUrl: './editar-planta.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './editar-planta.component.scss'
 })
 export class EditarPlantaComponent implements OnInit{

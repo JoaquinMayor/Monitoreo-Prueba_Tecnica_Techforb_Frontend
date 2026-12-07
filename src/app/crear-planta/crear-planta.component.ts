@@ -1,4 +1,4 @@
-import { Component, EventEmitter, OnInit, Output } from '@angular/core';
+import { Component, EventEmitter, OnInit, Output, ChangeDetectionStrategy } from '@angular/core';
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { Pais } from '../models/informacion/Pais';
 import { PlantaService } from '../services/PlantasService.service';
@@ -18,6 +18,7 @@ import { DatosCompartidosService } from '../services/DatosCompartidosService.ser
     selector: 'app-crear-planta',
     imports: [ReactiveFormsModule],
     templateUrl: './crear-planta.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './crear-planta.component.scss'
 })
 export class CrearPlantaComponent implements OnInit{

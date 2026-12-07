@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { UsuarioService } from '../services/UsuarioService.service';
 import { Router } from '@angular/router';
 
@@ -13,6 +13,7 @@ import { Router } from '@angular/router';
     selector: 'app-sidenav',
     imports: [],
     templateUrl: './sidenav.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './sidenav.component.scss'
 })
 export class SidenavComponent {

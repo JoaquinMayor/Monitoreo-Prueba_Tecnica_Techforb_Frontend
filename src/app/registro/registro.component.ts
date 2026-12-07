@@ -1,4 +1,4 @@
-import { Component, booleanAttribute } from '@angular/core';
+import { Component, booleanAttribute, ChangeDetectionStrategy } from '@angular/core';
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { UsuarioService } from '../services/UsuarioService.service';
 import { Router } from '@angular/router';
@@ -13,6 +13,7 @@ import { Usuario } from '../models/perfil/Usuario';
     selector: 'app-registro',
     imports: [ReactiveFormsModule],
     templateUrl: './registro.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './registro.component.scss'
 })
 export class RegistroComponent {

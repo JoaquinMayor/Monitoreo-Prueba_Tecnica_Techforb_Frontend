@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { UsuarioService } from '../services/UsuarioService.service';
 import { Usuario } from '../models/perfil/Usuario';
 
@@ -12,6 +12,7 @@ import { Usuario } from '../models/perfil/Usuario';
     selector: 'app-nav-bar',
     imports: [],
     templateUrl: './nav-bar.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './nav-bar.component.scss'
 })
 export class NavBarComponent implements OnInit{

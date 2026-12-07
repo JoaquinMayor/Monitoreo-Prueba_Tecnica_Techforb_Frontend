@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { LecturaService } from '../services/LecturaService.service';
 import { DatosCompartidosService } from '../services/DatosCompartidosService.service';
 /**
@@ -10,6 +10,7 @@ import { DatosCompartidosService } from '../services/DatosCompartidosService.ser
     selector: 'app-lecturas',
     imports: [],
     templateUrl: './lecturas.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './lecturas.component.scss'
 })
 export class LecturasComponent implements OnInit{

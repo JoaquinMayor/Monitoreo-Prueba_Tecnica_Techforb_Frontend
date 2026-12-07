@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { LecturaService } from '../services/LecturaService.service';
 import { SensorService } from '../services/SensoresService.service';
 import { DatosCompartidosService } from '../services/DatosCompartidosService.service';
@@ -12,6 +12,7 @@ import { DatosCompartidosService } from '../services/DatosCompartidosService.ser
     selector: 'app-global',
     imports: [],
     templateUrl: './global.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './global.component.scss'
 })
 export class GlobalComponent implements OnInit{
